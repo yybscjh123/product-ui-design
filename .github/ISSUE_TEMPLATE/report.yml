@@ -1,0 +1,31 @@
+name: 问题反馈
+description: 报告跨端选稿、素材检查或示例原型的问题。可用中文或英文。
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开讨论区。使用公开示例。请勿上传真实订单、私有设计稿、个人照片、密钥或付费服务响应。"
+  - type: input
+    id: environment
+    attributes:
+      label: 环境与版本
+      description: 请注明版本或提交号，以及使用的工具。
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样复现
+      description: "建议提供网页、小程序或 App，系统版本、视口尺寸、示例目录与出现问题的轮次。"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 可附脱敏后的错误摘要或最小示例。
+    validations:
+      required: true

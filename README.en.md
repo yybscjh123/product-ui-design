@@ -1,6 +1,9 @@
-# Product UI Design
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/art/cover-dark.png">
+  <img width="100%" src="./.github/art/cover-light.png" alt="Product UI Design · Web, WeChat Mini Programs and mobile apps">
+</picture>
 
-Formerly Banana2UI.
+**One brief, three ways to shop.** [Compare the designs ↗](https://yybscjh123.github.io/product-ui-design/market.html) · [Try the prototype ↗](https://yybscjh123.github.io/product-ui-design/produce/)
 
 Design websites, WeChat Mini Programs, and iOS or Android apps in chat. Start with an existing direction or compare three drafts when you need to choose. Your decisions, assets, and review evidence travel with the project.
 
@@ -47,3 +50,9 @@ The [optional Studio](docs/studio.md) adds screenshot comparison and static desi
 The web examples use two images generated with Antigravity (underlying model unconfirmed) and one local HTML render. WeChat examples are browser previews, not device-tested builds. Google API calls were tested with fixtures, not a live API key.
 
 Code is [MIT licensed](LICENSE). Bundled IBM Plex fonts use [SIL OFL](studio/OFL.txt). Generated images remain subject to applicable provider terms.
+
+## Feedback and contributions
+
+[Report a problem](https://github.com/yybscjh123/product-ui-design/issues/new/choose) · [Local checks and contribution guide](.github/CONTRIBUTING.md) · [CI runs](https://github.com/yybscjh123/product-ui-design/actions/workflows/test.yml)
+
+Formerly Banana2UI.

@@ -1,10 +1,13 @@
-# Product UI Design
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/art/cover-dark.png">
+  <img width="100%" src="./.github/art/cover-light.png" alt="Product UI Design · 网页、小程序与移动应用设计">
+</picture>
 
-**为网页、微信小程序和 App 做界面设计、素材、原型与实现验收。**
+**逛菜摊、照清单买菜，还是直接选晚餐套餐？**
 
-原项目名为 Banana2UI，现统一使用 Product UI Design。
+同一个菜场首页，三种买菜方式。用 Product UI Design 在对话里比较方案，选定后继续细化网页、微信小程序或 App，最后对照实机或浏览器检查实现。
 
-[English](README.en.md) · [最新版安装包](https://github.com/yybscjh123/product-ui-design/releases/latest) · [Skill 源码](skills/product-ui-design/SKILL.md) · [网页三稿](https://yybscjh123.github.io/product-ui-design/review.html) · [小程序三稿](https://yybscjh123.github.io/product-ui-design/market.html)
+[在线比较三稿 ↗](https://yybscjh123.github.io/product-ui-design/market.html) · [试试加购 ↗](https://yybscjh123.github.io/product-ui-design/produce/) · [网页示例](https://yybscjh123.github.io/product-ui-design/review.html) · [安装](#安装一个-skill) · [下载最新版](https://github.com/yybscjh123/product-ui-design/releases/latest) · [English](README.en.md)
 
 > **你**　给社区菜市场做个微信小程序首页。用户晚上选菜，第二天早上自提。
 >
@@ -49,7 +52,7 @@ Nano Banana 3 可用多张参考锁定主体和构图，并按需生成透明图
 
 辅助脚本需要 Node.js 22+，没有 npm 运行时依赖。纯对话模式可使用 Agent 已有的生图和预览工具。无需启动网页服务或配置 MCP。
 
-原 `banana2ui` 安装可迁移到新目录 `product-ui-design`，并更新指向旧目录的链接。已保存的 `brief.json`、选稿和复核记录继续可读。运行 `node skills/product-ui-design/scripts/workflow.mjs doctor` 可检查本机工具。
+本项目原名 Banana2UI。原 `banana2ui` 安装可迁移到新目录 `product-ui-design`，并更新指向旧目录的链接。已保存的 `brief.json`、选稿和复核记录继续可读。运行 `node skills/product-ui-design/scripts/workflow.mjs doctor` 可检查本机工具。
 
 ## 和 Agent 怎么说
 
@@ -105,3 +108,7 @@ node "$B" board examples/market
 ## 许可
 
 代码与原创示例源码使用 [MIT](LICENSE)。IBM Plex 字体遵循 [SIL OFL 1.1](studio/OFL.txt)。生成图的使用仍需遵循对应服务条款。项目独立开发，与 Google、腾讯无隶属关系。
+
+## 反馈与贡献
+
+提交问题时请注明平台、屏幕尺寸和出现问题的步骤。可用仓库的菜场样例，避免附带客户素材、访问令牌或真实订单。 [反馈问题](https://github.com/yybscjh123/product-ui-design/issues/new/choose) · [本地检查与贡献说明](.github/CONTRIBUTING.md) · [自动检查记录](https://github.com/yybscjh123/product-ui-design/actions/workflows/test.yml)
